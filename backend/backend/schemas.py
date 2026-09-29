@@ -1,12 +1,11 @@
 from pydantic import BaseModel, EmailStr
-from typing import Optional
 
 
 class CustomerCreate(BaseModel):
     name: str
     email: EmailStr
-    phone_number: Optional[str] = None
-    company_name: Optional[str] = None
+    phone_number: str | None = None
+    company_name: str | None = None
     service_interest: str
     message: str
 
